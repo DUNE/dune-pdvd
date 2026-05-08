@@ -1,4 +1,4 @@
-# dune-pdvd
+# dune-pd-vd
 ProtoDUNE-VD code for DUNE's Phlex-based software stack
 
 ## Copyright and Licensing
